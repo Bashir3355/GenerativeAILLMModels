@@ -1,0 +1,30 @@
+# AI-ML-Assignment-4-Generative-LLM
+
+*Name:* Bashir Abdulkadir
+*Model Used:* GPT-2 (gpt2)  
+*Task:* Text Generation  
+
+# Description
+For this assignment, I used GPT-2 to generate short creative texts based on a student-style prompt. I experimented with *temperature* to see how it affects the creativity and coherence of the story.
+
+*Prompt Used:*  
+"During the summer holidays, I tried something new and…"
+
+# Test Cases
+
+| Test Case ---- Parameter ---- Output Snippet ---- Observation                            
+| 1         ---- Temp=0.2  ---- "During the summer holidays, I tried something new and painted a small model car carefully..." ---- story was like repeating same phrase agina and again.           
+| 2         ---- Temp=0.7  ---- "During the summer holidays, I tried something new and went hiking with my friends in the forest, where we found a hidden waterfall..." ---- little bit creative and meaning full and not repeating the phrases.
+| 3         ---- Temp=1.0  ---- "During the summer holidays, I tried something new and started juggling mangoes while riding a scooter in the park..." ---- Very creative, sometimes less coherent and meaning full phrases.
+
+Conclusion
+
+When the temperature is 0.2, the story tends to repeat the same phrases again and again. It is safe and coherent, but not very creative.
+
+When the temperature is 0.7, the story becomes more creative and meaningful, with new ideas appearing and no repeated phrases.
+
+When the temperature is 1.0, the story is very creative and funny, but sometimes less coherent and the meaning of some phrases may be unclear.
+
+Overall, increasing the temperature increases creativity but may reduce coherence, while a low temperature keeps the text safe but repetitive.
+
+This shows how *temperature* controls randomness and creativity in text generation.
